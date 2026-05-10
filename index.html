@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Niche Content Hub | Tech & Gaming</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body { background-color: #0f172a; color: #f8fafc; }
+        .gradient-text {
+            background: linear-gradient(90deg, #38bdf8, #818cf8);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+</head>
+<body class="font-sans">
+
+    <!-- Navigation -->
+    <nav class="p-6 flex justify-between items-center max-w-6xl mx-auto">
+        <h1 class="text-2xl font-bold gradient-text">HUB_CORE</h1>
+        <div class="space-x-6">
+            <a href="#gaming" class="hover:text-sky-400 transition">Gaming</a>
+            <a href="#dev" class="hover:text-sky-400 transition">Development</a>
+            <a href="#shop" class="bg-sky-600 px-4 py-2 rounded-lg hover:bg-sky-500">Get Templates</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="py-20 text-center max-w-4xl mx-auto px-4">
+        <h2 class="text-5xl md:text-7xl font-extrabold mb-6">Level Up Your <span class="gradient-text">Digital Craft.</span></h2>
+        <p class="text-gray-400 text-xl mb-8">Tutorials, Flutter snippets, and cinematic gaming insights for creators.</p>
+        <div class="flex justify-center gap-4">
+            <button onclick="location.href='#dev'" class="border border-sky-500 text-sky-500 px-6 py-3 rounded-full hover:bg-sky-500 hover:text-white transition">Browse Code</button>
+            <button onclick="location.href='#gaming'" class="bg-white text-black px-6 py-3 rounded-full font-bold hover:bg-gray-200 transition">Gaming Narratives</button>
+        </div>
+    </header>
+
+    <!-- Content Grid -->
+    <main class="max-w-6xl mx-auto px-4 py-12">
+        
+        <!-- Gaming Section -->
+        <section id="gaming" class="mb-20">
+            <h3 class="text-3xl font-bold mb-8 flex items-center">
+                <span class="bg-sky-500 w-2 h-8 mr-3"></span> Gaming Hub
+            </h3>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-slate-800 p-6 rounded-2xl hover:ring-2 ring-sky-500 transition">
+                    <div class="h-40 bg-slate-700 rounded-xl mb-4 flex items-center justify-center text-gray-500 italic">Thumbnail Image</div>
+                    <h4 class="text-xl font-bold mb-2">Creating Cinematic GTA Narratives</h4>
+                    <p class="text-gray-400">How to capture high-stakes roleplay moments and turn them into viral YouTube stories.</p>
+                </div>
+                <div class="bg-slate-800 p-6 rounded-2xl hover:ring-2 ring-sky-500 transition">
+                    <div class="h-40 bg-slate-700 rounded-xl mb-4 flex items-center justify-center text-gray-500 italic">Thumbnail Image</div>
+                    <h4 class="text-xl font-bold mb-2">Budget Gaming Build Guide</h4>
+                    <p class="text-gray-400">The best mid-range components for editors who need performance without breaking the bank.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tech/Dev Section -->
+        <section id="dev" class="mb-20">
+            <h3 class="text-3xl font-bold mb-8 flex items-center">
+                <span class="bg-indigo-500 w-2 h-8 mr-3"></span> Developer Resources
+            </h3>
+            <div class="bg-slate-900 border border-slate-700 rounded-xl p-6 font-mono text-sm overflow-x-auto">
+                <p class="text-sky-400">// Flutter SQLite Integration Snippet</p>
+                <pre class="mt-4">
+Future&lt;void&gt; insertData(Item item) async {
+  final db = await database;
+  await db.insert('items', item.toMap(), 
+    conflictAlgorithm: ConflictAlgorithm.replace);
+}</pre>
+            </div>
+            <p class="mt-4 text-gray-400">Download our full Flutter boilerplate for local database apps in the shop.</p>
+        </section>
+
+    </main>
+
+    <!-- Footer / CTA -->
+    <footer class="bg-slate-900 py-12 px-4 text-center">
+        <h3 class="text-2xl font-bold mb-4">Ready to collaborate?</h3>
+        <p class="text-gray-400 mb-6">Available for WordPress dev and Video Editing projects.</p>
+        <a href="mailto:your-email@example.com" class="text-sky-400 font-bold underline">Get in Touch</a>
+        <p class="text-gray-600 mt-10 text-sm">© 2026 Niche Hub. Built with speed and precision.</p>
+    </footer>
+
+</body>
+</html>
