@@ -3,86 +3,164 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Niche Content Hub | Tech & Gaming</title>
+    
+    <!-- PRIMARY SEO TAGS -->
+    <title>PixelLogic | Gaming Narratives & Tech Solutions</title>
+    <meta name="description" content="Expert Video Editing, Flutter Development, and Cinematic Gaming Stories. Providing high-quality code snippets and gaming insights.">
+    <meta name="keywords" content="Video Editing, Flutter Developer, GTA RP, WordPress Expert, Soweto Tech, Gaming Presets">
+    <meta name="author" content="Your Name/PixelLogic">
+
+    <!-- OPEN GRAPH (How it looks when shared on WhatsApp/Social Media) -->
+    <meta property="og:title" content="PixelLogic | Tech & Gaming Hub">
+    <meta property="og:description" content="Custom Flutter snippets, cinematic editing, and gaming narratives in one place.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://yourusername.github.io/">
+    <meta property="og:image" content="https://yourusername.github.io/preview-image.jpg">
+
+    <!-- GOOGLE ALGORITHM SCHEMA (JSON-LD) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfessionalService",
+      "name": "PixelLogic Hub",
+      "description": "Professional Video Editing and Website Development services.",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Soweto",
+        "addressCountry": "ZA"
+      },
+      "knowsAbout": ["Video Editing", "Flutter Development", "WordPress", "Gaming Content"]
+    }
+    </script>
+
+    <!-- STYLING -->
     <script src="https://cdn.tailwindcss.com"></script>
     <style>
-        body { background-color: #0f172a; color: #f8fafc; }
-        .gradient-text {
-            background: linear-gradient(90deg, #38bdf8, #818cf8);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-        }
+        :root { scroll-behavior: smooth; }
+        body { background-color: #020617; color: #f8fafc; }
+        .gradient-bg { background: linear-gradient(135deg, #0ea5e9 0%, #6366f1 100%); }
+        .card-hover:hover { transform: translateY(-5px); border-color: #38bdf8; transition: all 0.3s ease; }
     </style>
 </head>
-<body class="font-sans">
+<body class="font-sans antialiased">
 
-    <!-- Navigation -->
-    <nav class="p-6 flex justify-between items-center max-w-6xl mx-auto">
-        <h1 class="text-2xl font-bold gradient-text">HUB_CORE</h1>
-        <div class="space-x-6">
-            <a href="#gaming" class="hover:text-sky-400 transition">Gaming</a>
-            <a href="#dev" class="hover:text-sky-400 transition">Development</a>
-            <a href="#shop" class="bg-sky-600 px-4 py-2 rounded-lg hover:bg-sky-500">Get Templates</a>
+    <!-- NAVIGATION -->
+    <nav class="sticky top-0 z-50 bg-slate-950/80 backdrop-blur-md border-b border-slate-800">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-black tracking-tighter text-white">PIXEL<span class="text-sky-500">LOGIC</span></a>
+            <div class="hidden md:flex space-x-8 text-sm font-medium uppercase tracking-widest">
+                <a href="#gaming" class="hover:text-sky-400 transition">Gaming</a>
+                <a href="#tech" class="hover:text-sky-400 transition">Tech</a>
+                <a href="#contact" class="hover:text-sky-400 transition">Contact</a>
+            </div>
+            <a href="#contact" class="gradient-bg px-5 py-2 rounded-full text-sm font-bold">WORK WITH ME</a>
         </div>
     </nav>
 
-    <!-- Hero Section -->
-    <header class="py-20 text-center max-w-4xl mx-auto px-4">
-        <h2 class="text-5xl md:text-7xl font-extrabold mb-6">Level Up Your <span class="gradient-text">Digital Craft.</span></h2>
-        <p class="text-gray-400 text-xl mb-8">Tutorials, Flutter snippets, and cinematic gaming insights for creators.</p>
-        <div class="flex justify-center gap-4">
-            <button onclick="location.href='#dev'" class="border border-sky-500 text-sky-500 px-6 py-3 rounded-full hover:bg-sky-500 hover:text-white transition">Browse Code</button>
-            <button onclick="location.href='#gaming'" class="bg-white text-black px-6 py-3 rounded-full font-bold hover:bg-gray-200 transition">Gaming Narratives</button>
+    <!-- HERO SECTION (High SEO Impact H1) -->
+    <header class="relative py-24 px-6 overflow-hidden">
+        <div class="max-w-4xl mx-auto text-center">
+            <span class="text-sky-500 font-bold tracking-widest uppercase text-sm">Professional Editor & Developer</span>
+            <h1 class="text-5xl md:text-7xl font-extrabold mt-4 mb-6 leading-tight">
+                Crafting Code & <span class="text-transparent bg-clip-text gradient-bg">Cinematic Stories.</span>
+            </h1>
+            <p class="text-slate-400 text-lg md:text-xl mb-10 max-w-2xl mx-auto">
+                Specializing in Flutter app development and high-octane video production for gaming communities.
+            </p>
+            <div class="flex flex-col md:flex-row justify-center gap-4">
+                <a href="#tech" class="bg-white text-slate-950 px-8 py-4 rounded-xl font-bold hover:bg-slate-200 transition">View My Code</a>
+                <a href="#gaming" class="bg-slate-800 text-white px-8 py-4 rounded-xl font-bold hover:bg-slate-700 transition">Watch Narratives</a>
+            </div>
         </div>
     </header>
 
-    <!-- Content Grid -->
-    <main class="max-w-6xl mx-auto px-4 py-12">
+    <!-- MAIN CONTENT -->
+    <main class="max-w-6xl mx-auto px-6 py-12">
         
-        <!-- Gaming Section -->
-        <section id="gaming" class="mb-20">
-            <h3 class="text-3xl font-bold mb-8 flex items-center">
-                <span class="bg-sky-500 w-2 h-8 mr-3"></span> Gaming Hub
-            </h3>
-            <div class="grid md:grid-cols-2 gap-8">
-                <div class="bg-slate-800 p-6 rounded-2xl hover:ring-2 ring-sky-500 transition">
-                    <div class="h-40 bg-slate-700 rounded-xl mb-4 flex items-center justify-center text-gray-500 italic">Thumbnail Image</div>
-                    <h4 class="text-xl font-bold mb-2">Creating Cinematic GTA Narratives</h4>
-                    <p class="text-gray-400">How to capture high-stakes roleplay moments and turn them into viral YouTube stories.</p>
+        <!-- SECTION 1: GAMING -->
+        <section id="gaming" class="py-16 border-t border-slate-900">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-12 gap-4">
+                <div>
+                    <h2 class="text-4xl font-bold text-white">Gaming Insights</h2>
+                    <p class="text-slate-400 mt-2">GTA RP cinematic techniques and hardware reviews.</p>
                 </div>
-                <div class="bg-slate-800 p-6 rounded-2xl hover:ring-2 ring-sky-500 transition">
-                    <div class="h-40 bg-slate-700 rounded-xl mb-4 flex items-center justify-center text-gray-500 italic">Thumbnail Image</div>
-                    <h4 class="text-xl font-bold mb-2">Budget Gaming Build Guide</h4>
-                    <p class="text-gray-400">The best mid-range components for editors who need performance without breaking the bank.</p>
-                </div>
+                <a href="#" class="text-sky-500 font-semibold hover:underline">View All Posts →</a>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Article 1 -->
+                <article class="bg-slate-900/50 border border-slate-800 rounded-2xl p-6 card-hover">
+                    <div class="aspect-video bg-slate-800 rounded-xl mb-4 overflow-hidden">
+                        <div class="w-full h-full flex items-center justify-center text-slate-600">Video Preview</div>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Cinematic Storytelling in RP</h3>
+                    <p class="text-sm text-slate-400 leading-relaxed">Mastering camera angles and pacing for mission-based YouTube shorts.</p>
+                </article>
+
+                <!-- Article 2 -->
+                <article class="bg-slate-900/50 border border-slate-800 rounded-2xl p-6 card-hover">
+                    <div class="aspect-video bg-slate-800 rounded-xl mb-4 overflow-hidden">
+                        <div class="w-full h-full flex items-center justify-center text-slate-600">Hardware Image</div>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Mid-Range Gaming Specs</h3>
+                    <p class="text-sm text-slate-400 leading-relaxed">Optimizing your workstation for Premiere Pro and smooth gameplay on a budget.</p>
+                </article>
+
+                <!-- Article 3 -->
+                <article class="bg-slate-900/50 border border-slate-800 rounded-2xl p-6 card-hover">
+                    <div class="aspect-video bg-slate-800 rounded-xl mb-4 overflow-hidden">
+                        <div class="w-full h-full flex items-center justify-center text-slate-600">Takealot Affiliate</div>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Top Creator Tools 2026</h3>
+                    <p class="text-sm text-slate-400 leading-relaxed">The essential gear I use every day, from mechanical tools to digital editors.</p>
+                </article>
             </div>
         </section>
 
-        <!-- Tech/Dev Section -->
-        <section id="dev" class="mb-20">
-            <h3 class="text-3xl font-bold mb-8 flex items-center">
-                <span class="bg-indigo-500 w-2 h-8 mr-3"></span> Developer Resources
-            </h3>
-            <div class="bg-slate-900 border border-slate-700 rounded-xl p-6 font-mono text-sm overflow-x-auto">
-                <p class="text-sky-400">// Flutter SQLite Integration Snippet</p>
-                <pre class="mt-4">
-Future&lt;void&gt; insertData(Item item) async {
-  final db = await database;
-  await db.insert('items', item.toMap(), 
-    conflictAlgorithm: ConflictAlgorithm.replace);
+        <!-- SECTION 2: TECH / FLUTTER -->
+        <section id="tech" class="py-16 border-t border-slate-900">
+            <h2 class="text-4xl font-bold mb-12">Dev Resources</h2>
+            <div class="grid lg:grid-cols-2 gap-12 items-start">
+                <div class="space-y-6">
+                    <div class="bg-slate-900 p-6 rounded-2xl border-l-4 border-sky-500">
+                        <h4 class="font-bold text-lg mb-2">Flutter & SQLite Integration</h4>
+                        <p class="text-slate-400 text-sm mb-4">A production-ready snippet for handling local data storage in Dart apps.</p>
+                        <pre class="bg-black/50 p-4 rounded-lg text-xs font-mono text-sky-300 overflow-x-auto">
+// Example Database Helper
+Future&lt;Database&gt; get database async {
+  if (_database != null) return _database!;
+  _database = await _initDB('local_assets.db');
+  return _database!;
 }</pre>
+                    </div>
+                </div>
+                <div class="bg-gradient-to-br from-slate-900 to-slate-800 p-8 rounded-3xl border border-slate-700">
+                    <h4 class="text-2xl font-bold mb-4">Premium Assets</h4>
+                    <p class="text-slate-400 mb-6 font-medium">Download my custom presets and code boilerplates.</p>
+                    <ul class="space-y-4 mb-8 text-sm">
+                        <li class="flex items-center text-slate-300"><span class="text-sky-500 mr-2">✓</span> CapCut Cinematic LUTs</li>
+                        <li class="flex items-center text-slate-300"><span class="text-sky-500 mr-2">✓</span> Flutter News/Blog UI Starter</li>
+                        <li class="flex items-center text-slate-300"><span class="text-sky-500 mr-2">✓</span> WordPress Performance Config</li>
+                    </ul>
+                    <button class="w-full py-4 rounded-xl bg-sky-600 font-bold hover:bg-sky-500 transition">Access Premium Shop</button>
+                </div>
             </div>
-            <p class="mt-4 text-gray-400">Download our full Flutter boilerplate for local database apps in the shop.</p>
         </section>
 
     </main>
 
-    <!-- Footer / CTA -->
-    <footer class="bg-slate-900 py-12 px-4 text-center">
-        <h3 class="text-2xl font-bold mb-4">Ready to collaborate?</h3>
-        <p class="text-gray-400 mb-6">Available for WordPress dev and Video Editing projects.</p>
-        <a href="mailto:your-email@example.com" class="text-sky-400 font-bold underline">Get in Touch</a>
-        <p class="text-gray-600 mt-10 text-sm">© 2026 Niche Hub. Built with speed and precision.</p>
+    <!-- FOOTER -->
+    <footer id="contact" class="bg-slate-950 border-t border-slate-900 pt-20 pb-10 px-6">
+        <div class="max-w-6xl mx-auto text-center">
+            <h2 class="text-3xl font-bold mb-4">Let's Build Something Together</h2>
+            <p class="text-slate-400 mb-8">Available for freelance WordPress, Video Editing, and Flutter projects.</p>
+            <div class="flex justify-center gap-6 mb-16">
+                <a href="#" class="text-slate-400 hover:text-white transition">YouTube</a>
+                <a href="#" class="text-slate-400 hover:text-white transition">LinkedIn</a>
+                <a href="#" class="text-slate-400 hover:text-white transition">GitHub</a>
+            </div>
+            <p class="text-slate-600 text-xs tracking-widest uppercase">© 2026 PIXELLOGIC | SOWETO, SOUTH AFRICA</p>
+        </div>
     </footer>
 
 </body>
